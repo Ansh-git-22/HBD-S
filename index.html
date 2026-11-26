@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eee4d2">
+  <meta name="description" content="A personal scrapbook made for a dear friend.">
+  <title>A Little World for You</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Special+Elite&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">little keepsakes <span>✳</span></a>
+    <a class="top-link" href="#letter">a note for you ↓</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-stamp">MADE WITH<br>CARE · 01</div>
+      <p class="kicker">A small collection of things that feel like you</p>
+      <h1 id="heroTitle">A Little World<br><em>for You</em></h1>
+      <p class="hero-sub" id="heroSubtitle">
+        A scrapbook of songs, stories, and little things I love about you.
+      </p>
+      <a class="round-link" href="#letter" aria-label="Go to the note">↓</a>
+      <span class="dried dried-hero" aria-hidden="true">❧</span>
+      <span class="sparkle sparkle-a">✳</span>
+      <span class="sparkle sparkle-b">✴</span>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-label"><span>01</span> A note, kept safe</div>
+
+      <div class="letter-shell">
+        <div class="letter-top">
+          <span>POSTMARK · WITH LOVE</span>
+          <span>✿　✿　✿</span>
+        </div>
+
+        <div class="letter-inner">
+          <div class="dry-rose rose-left" aria-hidden="true">❧</div>
+          <article id="letterText" class="letter-text"></article>
+          <div class="dry-rose rose-right" aria-hidden="true">❧</div>
+        </div>
+
+        <div class="letter-foot">FOLDED WITH A LITTLE LOVE <span>♡</span></div>
+      </div>
+    </section>
+
+    <section class="songs-section section" id="songs">
+      <div class="section-label"><span>02</span> The little soundtrack</div>
+
+      <div class="section-heading">
+        <p class="kicker">press play, think of us</p>
+        <h2>Songs with a place<br>in this story.</h2>
+      </div>
+
+      <div class="songs-grid" id="songsGrid"></div>
+    </section>
+
+    <section class="movies-section section" id="movies">
+      <div class="section-label"><span>03</span> The cinema corner</div>
+
+      <div class="section-heading">
+        <p class="kicker">stories worth keeping</p>
+        <h2>Our little film shelf.</h2>
+        <p class="section-desc">Add the movie posters and titles you want to keep close.</p>
+      </div>
+
+      <div class="movie-grid" id="movieGrid"></div>
+    </section>
+
+    <section class="videos-section section" id="videos">
+      <div class="section-label"><span>04</span> Little video moments</div>
+
+      <div class="section-heading">
+        <p class="kicker">saved clips, just as they are</p>
+        <h2>A few little videos.</h2>
+      </div>
+
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <footer>
+      <span class="footer-rose">❧</span>
+      <p>Some things are too lovely to leave in a camera roll.</p>
+      <span class="footer-from" id="footerFrom">Made for you, with care.</span>
+    </footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
